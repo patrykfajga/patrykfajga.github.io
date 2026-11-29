@@ -3,6 +3,8 @@ title: "Konferencje"
 description: ""
 ---
 
+Fajga P. (2026), „*Doomscrolling i przetwarzanie negatywnych wiadomości - Selektywna uwaga, reakcje afektywne i korelaty elektrofizjologiczne*” – poster, XI Ogólnopolska Konferencja Studentów i Młodych Naukowców „Psych-On”, Instytut Psychologii Uniwersytetu Łódzkiego, Łódź.
+
 Fajga P. (2026), „*Umysł i ciało pod presją wojny kognitywnej*” – poster, IV Międzynarodowa Konferencja Koła Naukowego „Psyche”, Uniwersytet Papieski Jana Pawła II w Krakowie.
 
 Fajga P. (2026), „*FlyMind – Od danych connectomowych do decyzji*”, Boundaries of Artificial Intelligence: From Computational Models to Mind Emulation and Superintelligent Systems, ISKIF UKEN w Krakowie.
@@ -16,6 +18,3 @@ Fajga P. (2026), „*Związek percepcyjnych wskazówek środowiskowych i instruk
 Fajga P. (2026), „*Związek percepcyjnych wskazówek środowiskowych i instrukcji werbalnych z poczuciem immersji w oparciu o autorski projekt gry na silniku Unity*”, I Przekrój Kognitywistyki Polskiej, Uniwersytet Mikołaja Kopernika w Toruniu.
 
 Fajga P., Wiaderna S., Kargól Z. (2025), „*XDR a SOAR - analiza porównawcza*”, Student Cybernetics Symposium, Wojskowa Akademia Techniczna w Warszawie.
-
-
-Fajga P. (2026), „*Doomscrolling i przetwarzanie negatywnych wiadomości - Selektywna uwaga, reakcje afektywne i korelaty elektrofizjologiczne*” – poster, XI Ogólnopolska Konferencja Studentów i Młodych Naukowców „Psych-On”, Instytut Psychologii Uniwersytetu Łódzkiego, Łódź.
