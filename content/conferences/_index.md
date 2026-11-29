@@ -16,3 +16,6 @@ Fajga P. (2026), „*Związek percepcyjnych wskazówek środowiskowych i instruk
 Fajga P. (2026), „*Związek percepcyjnych wskazówek środowiskowych i instrukcji werbalnych z poczuciem immersji w oparciu o autorski projekt gry na silniku Unity*”, I Przekrój Kognitywistyki Polskiej, Uniwersytet Mikołaja Kopernika w Toruniu.
 
 Fajga P., Wiaderna S., Kargól Z. (2025), „*XDR a SOAR - analiza porównawcza*”, Student Cybernetics Symposium, Wojskowa Akademia Techniczna w Warszawie.
+
+
+Fajga P. (2026), „*Doomscrolling i przetwarzanie negatywnych wiadomości - Selektywna uwaga, reakcje afektywne i korelaty elektrofizjologiczne*” – poster, XI Ogólnopolska Konferencja Studentów i Młodych Naukowców „Psych-On”, Instytut Psychologii Uniwersytetu Łódzkiego, Łódź.
